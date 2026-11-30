@@ -1,0 +1,24 @@
+[package]
+name = "cargo-publish-surface-audit"
+version = "0.1.0"
+edition = "2021"
+description = "Policy audit of the exact files Cargo will package for crates.io: denied paths, secrets, build artifacts, size limits, required files and baseline drift."
+license = "MIT"
+repository = "https://github.com/winplaybox-npm/cargo-publish-surface-audit"
+homepage = "https://github.com/winplaybox-npm/cargo-publish-surface-audit"
+documentation = "https://docs.rs/cargo-publish-surface-audit"
+readme = "README.md"
+keywords = ["cargo", "publish", "audit", "crates-io", "ci"]
+categories = ["development-tools::cargo-plugins", "command-line-utilities"]
+exclude = ["/.github", "/deny.toml"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.9"
+
+[dev-dependencies]
+tempfile = "3"
+
+[lints.rust]
+unsafe_code = "forbid"
